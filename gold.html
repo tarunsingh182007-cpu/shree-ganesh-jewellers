@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore 14 demo gold rings, necklaces, earrings, bangles, bracelets, chains and pendants at Shree Ganesh Jewellers.">
+  <meta name="theme-color" content="#30251E">
+  <title>Gold Jewellery — SHREE GANESH JEWELLERS</title>
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="announce-bar">
+  <div class="container announce-inner">
+    <div class="announce-msgs">
+      <span class="announce-item">Welcome to Shree Ganesh Jewellers.</span>
+      <span class="announce-dot" aria-hidden="true">✦</span>
+      <span class="announce-item">Discover timeless jewellery collections.</span>
+    </div>
+    <a class="announce-tag" href="#demo-notice">Demo Boutique Website</a>
+  </div>
+</div>
+<header class="site-header">
+  <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+  <div class="container header-bar">
+    <label for="nav-toggle" class="menu-toggle-label" aria-label="Open or close menu">
+      <span class="menu-icon" aria-hidden="true"><span class="bar-1"></span><span class="bar-2"></span><span class="bar-3"></span></span>
+    </label>
+    <!-- Brand logo: replace the text or emblem below with your own logo -->
+    <a class="brand" href="index.html" aria-label="Shree Ganesh Jewellers — Home">
+      <span class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 3l5 7-5 19-5-19 5-7z"/><path d="M16 3v26M6 10h20M6 10l10 19 10-19" opacity="0.75"/><circle cx="16" cy="16" r="12.5" stroke-width="0.8" stroke-dasharray="2 3"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Shree Ganesh</span>
+        <span class="brand-sub">Jewellers</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="gold.html" class="is-active" aria-current="page">Gold</a></li><li><a href="silver.html">Silver</a></li><li><a href="diamond.html">Diamond</a></li><li><a href="collections.html">Collections</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" popovertarget="search-popover" aria-label="Open demo search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+      </button>
+      <button type="button" class="icon-btn account-btn" popovertarget="account-popover" aria-label="Open demo account panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.6 4.2-5.5 7.5-5.5s6.1 1.9 7.5 5.5"/></svg>
+      </button>
+      <button type="button" class="icon-btn" popovertarget="bag-popover" aria-label="Open demo shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M5 8h14l-1 12H6L5 8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span class="bag-count" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" aria-label="Mobile navigation">
+    <div class="container mobile-menu-inner">
+      <ul><li><a class="mm-link" href="index.html">Home<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="shop.html">Shop<span aria-hidden="true">→</span></a></li><li><a class="mm-link is-active" href="gold.html" aria-current="page">Gold<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="silver.html">Silver<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="diamond.html">Diamond<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="collections.html">Collections<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="about.html">About<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="contact.html">Contact<span aria-hidden="true">→</span></a></li></ul>
+      <div class="mobile-menu-cta">
+        <a class="btn btn-gold btn-sm" href="collections.html">Explore Collections</a>
+        <a class="btn btn-outline btn-sm" href="shop.html">Shop All Jewellery</a>
+      </div>
+      <p class="mobile-menu-note">Demonstration website — cart, account and checkout are visual demos only. No real orders or payments are processed.</p>
+    </div>
+  </nav>
+</header>
+<!-- Native HTML popovers: work without JavaScript -->
+<div id="search-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Search Jewellery</h3>
+    <button type="button" class="popover-close" popovertarget="search-popover" popovertargetaction="hide" aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text">Demo search preview — this showcase does not run a live search index. Jump directly to a metal or collection below.</p>
+  <form action="shop.html" method="get">
+    <div class="field">
+      <label for="demo-search-input">Search keyword (demo)</label>
+      <input type="search" id="demo-search-input" placeholder="Try ‘jhumka’ or ‘bridal’" aria-describedby="search-help">
+    </div>
+    <button type="submit" class="btn btn-dark btn-sm btn-block">Go to Shop Overview</button>
+  </form>
+  <div class="popover-chips" id="search-help">
+    <a href="gold.html">Gold</a>
+    <a href="silver.html">Silver</a>
+    <a href="diamond.html">Diamond</a>
+    <a href="collections.html#wedding">Wedding</a>
+    <a href="collections.html#traditional">Temple &amp; Antique</a>
+  </div>
+</div>
+<div id="account-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>My Account</h3>
+    <button type="button" class="popover-close" popovertarget="account-popover" popovertargetaction="hide" aria-label="Close account panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text"><strong>Demo sign-in only.</strong> Login, customer accounts and order history are not active on this website. Nothing entered here is sent or saved.</p>
+  <form action="#account-note" method="get">
+    <div class="field">
+      <label for="demo-email">Email address (demo)</label>
+      <input type="email" id="demo-email" placeholder="you@example.com">
+    </div>
+    <div class="field">
+      <label for="demo-pass">Password (demo)</label>
+      <input type="password" id="demo-pass" placeholder="••••••••">
+    </div>
+    <button type="submit" class="btn btn-outline btn-sm btn-block">Demo Sign In (Inactive)</button>
+  </form>
+  <p id="account-note" class="form-fineprint">Nothing is authenticated or stored — submitting only highlights this note.</p>
+  <div class="popover-chips">
+    <a href="contact.html">Contact Boutique (Demo)</a>
+  </div>
+</div>
+<div id="bag-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Your Bag</h3>
+    <button type="button" class="popover-close" popovertarget="bag-popover" popovertargetaction="hide" aria-label="Close bag panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text">Your demo bag is empty. Online cart, checkout, login and payments are demonstrations only — no real transactions take place on this website.</p>
+  <div class="btn-row">
+    <a class="btn btn-dark btn-sm" href="shop.html">Browse Jewellery</a>
+    <button type="button" class="btn btn-outline btn-sm" popovertarget="bag-popover" popovertargetaction="hide">Close</button>
+  </div>
+</div>
+
+<main id="main-content">
+
+<section class="page-hero page-hero-dark">
+  <div class="container page-hero-grid">
+    <div class="page-hero-copy">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Gold</li></ol></nav>
+      <span class="eyebrow eyebrow-light">The Gold Boutique</span>
+      <h1>Gold Jewellery</h1>
+      <p>From auspicious bridal heirlooms to featherlight everyday chains, explore seven gold subcategories curated in warm, radiant tones. Filter below — purely with CSS.</p>
+      <div class="hero-chips"><a href="#subcat-rings">Gold Rings</a><a href="#subcat-necklaces">Gold Necklaces</a><a href="#subcat-earrings">Gold Earrings</a><a href="#subcat-bangles">Gold Bangles</a><a href="#subcat-bracelets">Gold Bracelets</a><a href="#subcat-chains">Gold Chains</a><a href="#subcat-pendants">Gold Pendants</a></div>
+    </div>
+    <div class="page-hero-media">
+      <img src="images/gold-hero.jpg" alt="Statement gold necklace displayed against a deep dark backdrop" fetchpriority="high" decoding="async" width="1200" height="900">
+    </div>
+  </div>
+</section>
+<section class="section section-white" id="catalogue">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head-copy">
+        <span class="eyebrow">Browse by Subcategory</span>
+        <h2>Gold Jewellery Categories</h2>
+        <p>Click a category tile or filter pill below to show only that subcategory — powered entirely by CSS.</p>
+      </div>
+    </div>
+    <div class="catalogue-shell" id="gold-catalogue">
+      <div class="subcat-tiles " aria-label="Subcategory quick filters"><div class="subcat-tile-wrap" id="subcat-rings">
+      <label class="subcat-tile" for="gf-rings" title="Filter to Gold Rings (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/kairav-textured-gold-band.jpg" alt="Gold Rings sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Rings</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-necklaces">
+      <label class="subcat-tile" for="gf-necklaces" title="Filter to Gold Necklaces (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/pdp-1.jpg" alt="Gold Necklaces sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Necklaces</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-earrings">
+      <label class="subcat-tile" for="gf-earrings" title="Filter to Gold Earrings (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/pratichi-gold-jhumkas.jpg" alt="Gold Earrings sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Earrings</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-bangles">
+      <label class="subcat-tile" for="gf-bangles" title="Filter to Gold Bangles (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/twirled-wonder-gold-bangle.jpg" alt="Gold Bangles sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Bangles</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-bracelets">
+      <label class="subcat-tile" for="gf-bracelets" title="Filter to Gold Bracelets (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/clariane-link-gold-bracelet.jpg" alt="Gold Bracelets sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Bracelets</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-chains">
+      <label class="subcat-tile" for="gf-chains" title="Filter to Gold Chains (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/shravya-classic-gold-chain.jpg" alt="Gold Chains sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Chains</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div>
+<div class="subcat-tile-wrap" id="subcat-pendants">
+      <label class="subcat-tile" for="gf-pendants" title="Filter to Gold Pendants (CSS-only filter)">
+        <span class="subcat-tile-img"><img src="images/prajna-ruby-gold-pendant.jpg" alt="Gold Pendants sample design" loading="lazy" decoding="async" width="400" height="400"></span>
+        <span class="subcat-tile-name">Gold Pendants</span>
+        <span class="subcat-tile-count">2 demo designs</span>
+      </label>
+    </div></div>
+      <div class="filter-panel" aria-label="Filter gold subcategories (CSS-only)">
+        <div class="filter-row">
+          <span class="filter-label-title">Filter</span>
+          <div class="filter-options" role="radiogroup" aria-label="gold subcategory filter"><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-all" checked><label class="filter-pill" for="gf-all">All Gold</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-rings"><label class="filter-pill" for="gf-rings">Gold Rings</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-necklaces"><label class="filter-pill" for="gf-necklaces">Gold Necklaces</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-earrings"><label class="filter-pill" for="gf-earrings">Gold Earrings</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-bangles"><label class="filter-pill" for="gf-bangles">Gold Bangles</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-bracelets"><label class="filter-pill" for="gf-bracelets">Gold Bracelets</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-chains"><label class="filter-pill" for="gf-chains">Gold Chains</label></span><span class="filter-opt"><input type="radio" class="filter-input" name="gold-filter" id="gf-pendants"><label class="filter-pill" for="gf-pendants">Gold Pendants</label></span></div>
+        </div>
+      </div>
+      <div class="filter-meta">
+        <span>14 demo designs across 7 subcategories</span>
+        <span>Sample prices &amp; specifications only</span>
+      </div>
+      <div class="product-grid">
+<article class="product-card" data-family="gold" data-sub="gold-rings" data-type="rings">
+  <div class="card-media">
+    <span class="card-badge">Bestseller</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0013" aria-label="Save Kairav Textured Gold Band to demo wishlist">
+    <label for="wish-p0013" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Kairav Textured Gold Band (demo product page)">
+      <img class="card-img card-img-main" src="images/kairav-textured-gold-band.jpg" alt="Kairav Textured Gold Band — Gold Rings studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/kairav-textured-gold-band-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Rings</p>
+    <h3 class="card-title"><a href="product.html">Kairav Textured Gold Band</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹42,500</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-rings" data-type="rings">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0017" aria-label="Save Dionne Emerald-Accent Gold Ring to demo wishlist">
+    <label for="wish-p0017" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Dionne Emerald-Accent Gold Ring (demo product page)">
+      <img class="card-img card-img-main" src="images/dionne-accent-gold-ring.jpg" alt="Dionne Emerald-Accent Gold Ring — Gold Rings studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/dionne-accent-gold-ring-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Rings</p>
+    <h3 class="card-title"><a href="product.html">Dionne Emerald-Accent Gold Ring</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹68,900</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-necklaces" data-type="necklaces">
+  <div class="card-media">
+    <span class="card-badge">Bestseller</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0026" aria-label="Save Ambrosia Heritage Gold Necklace to demo wishlist">
+    <label for="wish-p0026" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Ambrosia Heritage Gold Necklace (demo product page)">
+      <img class="card-img card-img-main" src="images/pdp-1.jpg" alt="Ambrosia Heritage Gold Necklace — Gold Necklaces studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/ambrosia-gold-necklace-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Necklaces</p>
+    <h3 class="card-title"><a href="product.html">Ambrosia Heritage Gold Necklace</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹2,45,000</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-necklaces" data-type="necklaces">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0039" aria-label="Save Yasahiro Temple Collar Necklace to demo wishlist">
+    <label for="wish-p0039" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Yasahiro Temple Collar Necklace (demo product page)">
+      <img class="card-img card-img-main" src="images/yasahiro-collar-necklace.jpg" alt="Yasahiro Temple Collar Necklace — Gold Necklaces studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/yasahiro-collar-necklace-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Necklaces</p>
+    <h3 class="card-title"><a href="product.html">Yasahiro Temple Collar Necklace</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹1,86,500</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-earrings" data-type="earrings">
+  <div class="card-media">
+    <span class="card-badge">Bestseller</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0073" aria-label="Save Pratichi Classic Gold Jhumkas to demo wishlist">
+    <label for="wish-p0073" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Pratichi Classic Gold Jhumkas (demo product page)">
+      <img class="card-img card-img-main" src="images/pratichi-gold-jhumkas.jpg" alt="Pratichi Classic Gold Jhumkas — Gold Earrings studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/pratichi-gold-jhumkas-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Earrings</p>
+    <h3 class="card-title"><a href="product.html">Pratichi Classic Gold Jhumkas</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹1,12,000</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-earrings" data-type="earrings">
+  <div class="card-media">
+    <span class="card-badge badge-new">New Arrival</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0060" aria-label="Save Baggy Pearl Gold Hoop Earrings to demo wishlist">
+    <label for="wish-p0060" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Baggy Pearl Gold Hoop Earrings (demo product page)">
+      <img class="card-img card-img-main" src="images/baggy-pearl-gold-hoops.jpg" alt="Baggy Pearl Gold Hoop Earrings — Gold Earrings studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/baggy-pearl-gold-hoops-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Earrings</p>
+    <h3 class="card-title"><a href="product.html">Baggy Pearl Gold Hoop Earrings</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹46,800</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-bangles" data-type="bangles">
+  <div class="card-media">
+    <span class="card-badge">Bestseller</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0109" aria-label="Save Twirled Wonder Gold Bangle to demo wishlist">
+    <label for="wish-p0109" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Twirled Wonder Gold Bangle (demo product page)">
+      <img class="card-img card-img-main" src="images/twirled-wonder-gold-bangle.jpg" alt="Twirled Wonder Gold Bangle — Gold Bangles studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/twirled-wonder-gold-bangle-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Bangles</p>
+    <h3 class="card-title"><a href="product.html">Twirled Wonder Gold Bangle</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹1,38,500</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-bangles" data-type="bangles">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0112" aria-label="Save Sheree Oval Gold Bangle to demo wishlist">
+    <label for="wish-p0112" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Sheree Oval Gold Bangle (demo product page)">
+      <img class="card-img card-img-main" src="images/sheree-oval-gold-bangle.jpg" alt="Sheree Oval Gold Bangle — Gold Bangles studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/sheree-oval-gold-bangle-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Bangles</p>
+    <h3 class="card-title"><a href="product.html">Sheree Oval Gold Bangle</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹1,24,000</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-bracelets" data-type="bracelets">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0125" aria-label="Save Clariane Link Gold Bracelet to demo wishlist">
+    <label for="wish-p0125" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Clariane Link Gold Bracelet (demo product page)">
+      <img class="card-img card-img-main" src="images/clariane-link-gold-bracelet.jpg" alt="Clariane Link Gold Bracelet — Gold Bracelets studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/clariane-link-gold-bracelet-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Bracelets</p>
+    <h3 class="card-title"><a href="product.html">Clariane Link Gold Bracelet</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹68,500</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-bracelets" data-type="bracelets">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0140" aria-label="Save Rugged Men&#x27;s Gold Chain Bracelet to demo wishlist">
+    <label for="wish-p0140" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Rugged Men&#x27;s Gold Chain Bracelet (demo product page)">
+      <img class="card-img card-img-main" src="images/mens-gold-curb-bracelet.jpg" alt="Rugged Men&#x27;s Gold Chain Bracelet — Gold Bracelets studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/mens-gold-curb-bracelet-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Bracelets</p>
+    <h3 class="card-title"><a href="product.html">Rugged Men&#x27;s Gold Chain Bracelet</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹74,200</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-chains" data-type="chains">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0144" aria-label="Save Shravya Classic Gold Chain to demo wishlist">
+    <label for="wish-p0144" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Shravya Classic Gold Chain (demo product page)">
+      <img class="card-img card-img-main" src="images/shravya-classic-gold-chain.jpg" alt="Shravya Classic Gold Chain — Gold Chains studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/shravya-classic-gold-chain-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Chains</p>
+    <h3 class="card-title"><a href="product.html">Shravya Classic Gold Chain</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹92,500</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-chains" data-type="chains">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0148" aria-label="Save Nia Textured Gold Chain to demo wishlist">
+    <label for="wish-p0148" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Nia Textured Gold Chain (demo product page)">
+      <img class="card-img card-img-main" src="images/nia-textured-gold-chain.jpg" alt="Nia Textured Gold Chain — Gold Chains studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/nia-textured-gold-chain-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Chains</p>
+    <h3 class="card-title"><a href="product.html">Nia Textured Gold Chain</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹1,04,000</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-pendants" data-type="pendants">
+  <div class="card-media">
+    
+    <input type="checkbox" class="wish-toggle" id="wish-p0182" aria-label="Save Prajna Ruby-Accent Gold Pendant to demo wishlist">
+    <label for="wish-p0182" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Prajna Ruby-Accent Gold Pendant (demo product page)">
+      <img class="card-img card-img-main" src="images/prajna-ruby-gold-pendant.jpg" alt="Prajna Ruby-Accent Gold Pendant — Gold Pendants studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/prajna-ruby-gold-pendant-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Pendants</p>
+    <h3 class="card-title"><a href="product.html">Prajna Ruby-Accent Gold Pendant</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹38,900</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+<article class="product-card" data-family="gold" data-sub="gold-pendants" data-type="pendants">
+  <div class="card-media">
+    <span class="card-badge badge-new">New Arrival</span>
+    <input type="checkbox" class="wish-toggle" id="wish-p0183" aria-label="Save Preen Petiole Gold Pendant to demo wishlist">
+    <label for="wish-p0183" class="wish-btn" title="Save to demo wishlist (visual only)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.2C6.5 16.4 3 13.1 3 9.2 3 6.5 5 4.5 7.6 4.5c1.8 0 3.4 1 4.4 2.5 1-1.5 2.6-2.5 4.4-2.5C19 4.5 21 6.5 21 9.2c0 3.9-3.5 7.2-9 11z"/></svg></label>
+    <a href="product.html" class="card-img-link" aria-label="View details of Preen Petiole Gold Pendant (demo product page)">
+      <img class="card-img card-img-main" src="images/preen-petal-gold-pendant.jpg" alt="Preen Petiole Gold Pendant — Gold Pendants studio product photograph (demo jewellery design)" loading="lazy" decoding="async" width="1000" height="1000">
+      <img class="card-img card-img-alt" src="images/preen-petal-gold-pendant-alt.jpg" alt="" loading="lazy" decoding="async" width="1000" height="1000" aria-hidden="true">
+    </a>
+  </div>
+  <div class="card-body">
+    <p class="card-cat">Gold Pendants</p>
+    <h3 class="card-title"><a href="product.html">Preen Petiole Gold Pendant</a></h3>
+    <div class="card-price-row">
+      <span class="card-price">₹42,600</span>
+      <span class="price-demo">Demo price</span>
+    </div>
+    <div class="card-actions">
+      <a class="btn btn-outline" href="product.html">View Details</a>
+      <button type="button" class="btn btn-dark" popovertarget="demo-bag">Add to Cart</button>
+    </div>
+  </div>
+</article>
+      </div>
+      <div class="mt-26">
+        <div class="demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></svg><div><strong>Demo gold catalogue:</strong> These 14 products illustrate the 7 gold subcategories on a single page. Clicking any ‘View Details’ button opens our shared sample product detail page (<code>product.html</code>). Metal purity, weights, stone counts and INR prices are fictional sample values, not verified boutique inventory.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-cream" aria-labelledby="guide-heading">
+  <div class="container-narrow">
+    <div class="section-head-center">
+      <span class="eyebrow">Knowledge &amp; Care</span>
+      <h2 id="guide-heading">Gold Guide: Purity, Occasions &amp; Care</h2>
+      <p>Educational notes to help you appreciate and care for gold jewellery.</p>
+    </div>
+    <div class="accordion-group">
+      <details class="acc" open>
+          <summary>Understanding Gold Purity — 22K, 18K &amp; 14K (Educational)</summary>
+          <div class="acc-body"><p>Gold purity is expressed in karats: 24K is pure gold, while 22K contains 91.6% gold, 18K contains 75% gold and 14K contains 58.5% gold alloyed with metals such as copper, silver and zinc for strength and colour.</p><p><strong>Demo disclaimer:</strong> Karat labels and sample prices shown on this website are fictional illustrative values only and are not verified purity claims. In a real purchase, always ask for the boutique's official hallmark and certification documentation.</p></div>
+        </details>
+<details class="acc">
+          <summary>How to Choose Gold Jewellery for Your Occasion</summary>
+          <div class="acc-body"><ul><li><strong>Weddings &amp; bridal:</strong> Statement chokers, temple necklaces and layered bangles create ceremonial presence.</li><li><strong>Festive gatherings:</strong> Antique-finish jhumkas, medium-weight chains and colourful stone accents pair beautifully with silk sarees and lehengas.</li><li><strong>Everyday wear:</strong> Lightweight chains, small hoops, studs and slim bangles balance comfort with polish.</li></ul></div>
+        </details>
+<details class="acc">
+          <summary>Caring for Your Gold Pieces</summary>
+          <div class="acc-body"><ul><li>Wipe gently with a soft, lint-free cloth after wearing to remove skin oils and perfume residue.</li><li>Store each piece separately in a soft pouch or lined box so chains do not tangle and polished surfaces do not scratch.</li><li>Put jewellery on after applying perfume, hairspray and lotions; remove before swimming or heavy housework.</li></ul></div>
+        </details>
+    </div>
+  </div>
+</section>
+<section class="cta-band" aria-label="Call to action">
+  <div class="container cta-inner">
+    <div>
+      <h2>Explore Gold Wedding &amp; Temple Edits</h2>
+      <p>See how gold necklaces, jhumkas and bangles come together in our Wedding, Bridal Gold and Traditional Indian collections.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="collections.html">Explore Collections</a>
+      <a class="btn btn-outline-light" href="shop.html">Shop All Jewellery</a>
+    </div>
+  </div>
+</section>
+<div id="demo-bag" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Demo Bag Preview</h3>
+    <button type="button" class="popover-close" popovertarget="demo-bag" popovertargetaction="hide" aria-label="Close demo bag message">✕</button>
+  </div>
+  <p class="popover-text"><strong>Added to demo preview only.</strong> No item was saved to a real cart, no order was placed and no payment was taken. Cart, checkout and payments are illustrations on this demo website.</p>
+  <div class="btn-row">
+    <a class="btn btn-dark btn-sm" href="shop.html">Continue Browsing</a>
+    <button type="button" class="btn btn-outline btn-sm" popovertarget="demo-bag" popovertargetaction="hide">Got It</button>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <!-- Footer logo (text-based, easy to replace) -->
+        <a class="brand" href="index.html" aria-label="Shree Ganesh Jewellers — Home">
+          <span class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 3l5 7-5 19-5-19 5-7z"/><path d="M16 3v26M6 10h20M6 10l10 19 10-19" opacity="0.75"/><circle cx="16" cy="16" r="12.5" stroke-width="0.8" stroke-dasharray="2 3"/></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Shree Ganesh</span>
+            <span class="brand-sub">Jewellers</span>
+          </span>
+        </a>
+        <p class="footer-tagline">“Tradition in Every Detail, Elegance in Every Creation.”</p>
+        <p class="footer-blurb">A luxury demonstration showcase celebrating gold, silver and diamond jewellery inspired by Indian craftsmanship.</p>
+        <div class="footer-contact">
+          <p class="footer-contact-person">Contact Person: <strong>Tarun Singh</strong></p>
+          <a class="footer-contact-phone" href="tel:8171803645" aria-label="Call Tarun Singh on 8171803645">Phone: 8171803645</a>
+        </div>
+        
+      <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M14.5 8.5H17V4.8h-2.8c-2.6 0-4.2 1.6-4.2 4.3v2H7.5V15H10v6h3.8v-6h2.8l.5-3.9h-3.3V9.3c0-.6.3-.8.7-.8z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M10 19l2.2-8.5M9.5 10.5c-.4-2 1-3.7 2.8-3.7 1.9 0 3.1 1.3 3.1 3.2 0 2.1-1 3.7-2.5 3.7-.8 0-1.4-.5-1.3-1.3"/></svg></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+      </div>
+      <div class="footer-col">
+        <h3>Shop Jewellery</h3>
+        <ul>
+          <li><a href="shop.html">All Jewellery</a></li>
+          <li><a href="gold.html">Gold Jewellery</a></li>
+          <li><a href="silver.html">Silver Jewellery</a></li>
+          <li><a href="diamond.html">Diamond Jewellery</a></li>
+          <li><a href="product.html">Featured Piece Details</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Collections</h3>
+        <ul>
+          <li><a href="collections.html#wedding">Wedding Jewellery</a></li>
+          <li><a href="collections.html#bridal-gold">Bridal Gold</a></li>
+          <li><a href="collections.html#everyday">Everyday Jewellery</a></li>
+          <li><a href="collections.html#traditional">Traditional Indian</a></li>
+          <li><a href="collections.html#festive">Festive Jewellery</a></li>
+          <li><a href="collections.html#modern-diamond">Modern Diamond</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Maison &amp; Care</h3>
+        <ul>
+          <li><a href="about.html">Our Story &amp; Values</a></li>
+          <li><a href="about.html#craftsmanship">Indian Craftsmanship</a></li>
+          <li><a href="contact.html">Contact &amp; Store Details</a></li>
+          <li><a href="product.html#delivery">Delivery Information</a></li>
+          <li><a href="product.html#care">Jewellery Care Guide</a></li>
+          <li><a href="contact.html#faq">Demo FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="demo-note footer-demo-notice" id="demo-notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></svg>
+      <div>
+        <strong>Demonstration website — please read.</strong>
+        This is a frontend-only concept for <strong>Shree Ganesh Jewellers</strong>. All product names, prices in INR, purity, weights, stone details, ratings and availability are fictional sample data and do <strong>not</strong> represent actual shop inventory or offers. Cart, checkout, login, payments, search, newsletter and contact forms are non-transactional demos; no submissions are processed or stored. Direct contact person: Tarun Singh (phone/WhatsApp: 8171803645). Shop address, email and opening hours on the Contact page remain editable placeholders.
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-bar">
+        <span>© 2026 Shree Ganesh Jewellers — Demonstration Website. All rights reserved.</span>
+        <span>Built with HTML5 &amp; CSS3 only · No online transactions</span>
+      </div>
+      <p class="footer-credits">Demo imagery note: Sample photography is bundled locally for educational and design-preview purposes only and belongs to its respective photographers/rights holders (source credits and replacement instructions are documented in README.md). Replace all sample imagery and demo values with the boutique's own licensed assets and verified data before any commercial use.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

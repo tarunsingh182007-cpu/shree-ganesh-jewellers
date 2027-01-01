@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover six curated jewellery collections: Wedding, Bridal Gold, Everyday, Traditional Indian, Festive and Modern Diamond.">
+  <meta name="theme-color" content="#30251E">
+  <title>Exclusive Collections — SHREE GANESH JEWELLERS</title>
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<div class="announce-bar">
+  <div class="container announce-inner">
+    <div class="announce-msgs">
+      <span class="announce-item">Welcome to Shree Ganesh Jewellers.</span>
+      <span class="announce-dot" aria-hidden="true">✦</span>
+      <span class="announce-item">Discover timeless jewellery collections.</span>
+    </div>
+    <a class="announce-tag" href="#demo-notice">Demo Boutique Website</a>
+  </div>
+</div>
+<header class="site-header">
+  <input type="checkbox" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+  <div class="container header-bar">
+    <label for="nav-toggle" class="menu-toggle-label" aria-label="Open or close menu">
+      <span class="menu-icon" aria-hidden="true"><span class="bar-1"></span><span class="bar-2"></span><span class="bar-3"></span></span>
+    </label>
+    <!-- Brand logo: replace the text or emblem below with your own logo -->
+    <a class="brand" href="index.html" aria-label="Shree Ganesh Jewellers — Home">
+      <span class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 3l5 7-5 19-5-19 5-7z"/><path d="M16 3v26M6 10h20M6 10l10 19 10-19" opacity="0.75"/><circle cx="16" cy="16" r="12.5" stroke-width="0.8" stroke-dasharray="2 3"/></svg></span>
+      <span class="brand-text">
+        <span class="brand-name">Shree Ganesh</span>
+        <span class="brand-sub">Jewellers</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <ul><li><a href="index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="gold.html">Gold</a></li><li><a href="silver.html">Silver</a></li><li><a href="diamond.html">Diamond</a></li><li><a href="collections.html" class="is-active" aria-current="page">Collections</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="icon-btn" popovertarget="search-popover" aria-label="Open demo search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+      </button>
+      <button type="button" class="icon-btn account-btn" popovertarget="account-popover" aria-label="Open demo account panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.4-3.6 4.2-5.5 7.5-5.5s6.1 1.9 7.5 5.5"/></svg>
+      </button>
+      <button type="button" class="icon-btn" popovertarget="bag-popover" aria-label="Open demo shopping bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M5 8h14l-1 12H6L5 8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span class="bag-count" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-menu" aria-label="Mobile navigation">
+    <div class="container mobile-menu-inner">
+      <ul><li><a class="mm-link" href="index.html">Home<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="shop.html">Shop<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="gold.html">Gold<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="silver.html">Silver<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="diamond.html">Diamond<span aria-hidden="true">→</span></a></li><li><a class="mm-link is-active" href="collections.html" aria-current="page">Collections<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="about.html">About<span aria-hidden="true">→</span></a></li><li><a class="mm-link" href="contact.html">Contact<span aria-hidden="true">→</span></a></li></ul>
+      <div class="mobile-menu-cta">
+        <a class="btn btn-gold btn-sm" href="collections.html">Explore Collections</a>
+        <a class="btn btn-outline btn-sm" href="shop.html">Shop All Jewellery</a>
+      </div>
+      <p class="mobile-menu-note">Demonstration website — cart, account and checkout are visual demos only. No real orders or payments are processed.</p>
+    </div>
+  </nav>
+</header>
+<!-- Native HTML popovers: work without JavaScript -->
+<div id="search-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Search Jewellery</h3>
+    <button type="button" class="popover-close" popovertarget="search-popover" popovertargetaction="hide" aria-label="Close search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text">Demo search preview — this showcase does not run a live search index. Jump directly to a metal or collection below.</p>
+  <form action="shop.html" method="get">
+    <div class="field">
+      <label for="demo-search-input">Search keyword (demo)</label>
+      <input type="search" id="demo-search-input" placeholder="Try ‘jhumka’ or ‘bridal’" aria-describedby="search-help">
+    </div>
+    <button type="submit" class="btn btn-dark btn-sm btn-block">Go to Shop Overview</button>
+  </form>
+  <div class="popover-chips" id="search-help">
+    <a href="gold.html">Gold</a>
+    <a href="silver.html">Silver</a>
+    <a href="diamond.html">Diamond</a>
+    <a href="collections.html#wedding">Wedding</a>
+    <a href="collections.html#traditional">Temple &amp; Antique</a>
+  </div>
+</div>
+<div id="account-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>My Account</h3>
+    <button type="button" class="popover-close" popovertarget="account-popover" popovertargetaction="hide" aria-label="Close account panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text"><strong>Demo sign-in only.</strong> Login, customer accounts and order history are not active on this website. Nothing entered here is sent or saved.</p>
+  <form action="#account-note" method="get">
+    <div class="field">
+      <label for="demo-email">Email address (demo)</label>
+      <input type="email" id="demo-email" placeholder="you@example.com">
+    </div>
+    <div class="field">
+      <label for="demo-pass">Password (demo)</label>
+      <input type="password" id="demo-pass" placeholder="••••••••">
+    </div>
+    <button type="submit" class="btn btn-outline btn-sm btn-block">Demo Sign In (Inactive)</button>
+  </form>
+  <p id="account-note" class="form-fineprint">Nothing is authenticated or stored — submitting only highlights this note.</p>
+  <div class="popover-chips">
+    <a href="contact.html">Contact Boutique (Demo)</a>
+  </div>
+</div>
+<div id="bag-popover" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Your Bag</h3>
+    <button type="button" class="popover-close" popovertarget="bag-popover" popovertargetaction="hide" aria-label="Close bag panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+  <p class="popover-text">Your demo bag is empty. Online cart, checkout, login and payments are demonstrations only — no real transactions take place on this website.</p>
+  <div class="btn-row">
+    <a class="btn btn-dark btn-sm" href="shop.html">Browse Jewellery</a>
+    <button type="button" class="btn btn-outline btn-sm" popovertarget="bag-popover" popovertargetaction="hide">Close</button>
+  </div>
+</div>
+
+<main id="main-content">
+
+<section class="page-hero">
+  <div class="container page-hero-grid">
+    <div class="page-hero-copy">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Collections</li></ol></nav>
+      <span class="eyebrow">Curated Edits</span>
+      <h1>Exclusive Collections</h1>
+      <p>Six curated worlds of adornment — from sacred wedding rituals to modern diamond minimalism. Jump straight to a collection below.</p>
+      <div class="hero-chips"><a href="#wedding">Wedding Jewellery Collection</a><a href="#bridal-gold">Bridal Gold Collection</a><a href="#everyday">Everyday Jewellery</a><a href="#traditional">Traditional Indian Jewellery</a><a href="#festive">Festive Jewellery</a><a href="#modern-diamond">Modern Diamond Collection</a></div>
+    </div>
+    <div class="page-hero-media">
+      <img src="images/collections-hero.jpg" alt="Gold necklace and bracelet styled together against a warm brown backdrop" fetchpriority="high" decoding="async" width="1200" height="900">
+    </div>
+  </div>
+</section>
+<section class="section section-white" aria-label="The six curated collections">
+  <div class="container">
+    <div class="demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></svg><div><strong>Curated inspiration showcase:</strong> Collections group jewellery by mood, occasion and craft inspiration. Product images and editorial photographs are sample visuals; prices and metal specifications throughout the site are fictional demo data, not fixed-price collection bundles.</div></div>
+
+    <article class="collection-row" id="wedding" aria-labelledby="wedding-title">
+      <div class="collection-photo">
+        <img src="images/coll-wedding.jpg" alt="Gold necklace styled on a model for wedding occasion inspiration" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 01 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Once in a Lifetime</span>
+        <h2 id="wedding-title">Wedding Jewellery Collection</h2>
+        <p>A wedding look is composed layer by layer — the neckline that frames the vows, earrings that catch candlelight during the pheras, bangles that chime softly with every gesture. Our Wedding Jewellery Collection brings those elements into one harmonious vision.</p>
+        <p>Explore statement chokers, collar necklaces, bridal earring drops and wrist stacks curated to complement both classic silk lehengas and contemporary pastel ensembles. Balance heavy ceremonial pieces with lighter companions so comfort lasts from the morning rituals to the final farewell.</p>
+        <div class="collection-tags"><span>Bridal Chokers</span><span>Layered Necklaces</span><span>Statement Jhumkas</span><span>Bangle Stacks</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="gold.html">Shop Gold Bridal Styles</a>
+          <a class="btn btn-outline" href="shop.html">View All Jewellery</a>
+        </div>
+      </div>
+    </article>
+    <article class="collection-row is-reversed" id="bridal-gold" aria-labelledby="bridal-gold-title">
+      <div class="collection-photo">
+        <img src="images/coll-bridal-gold.jpg" alt="Yellow gold necklaces layered on a model against a bright background" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 02 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Auspicious Warmth</span>
+        <h2 id="bridal-gold-title">Bridal Gold Collection</h2>
+        <p>In Indian weddings, gold is more than adornment — it carries blessings, family memory and the promise of prosperity. The Bridal Gold Collection celebrates the depth of yellow gold through regal collars, antique finishes and silhouettes drawn from regional bridal traditions.</p>
+        <p>From broad temple-inspired chokers to sculpted haram-style long necklaces, these pieces are chosen for presence and proportion. Pair a commanding bridal collar with subtler earrings, or let a long antique necklace cascade over embroidery for a regal two-length silhouette.</p>
+        <div class="collection-tags"><span>Antique Finish</span><span>Bridal Collars</span><span>Temple Motifs</span><span>Heritage Gold</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="gold.html#subcat-necklaces">Explore Gold Necklaces</a>
+          <a class="btn btn-outline" href="gold.html#subcat-earrings">Explore Gold Earrings</a>
+        </div>
+      </div>
+    </article>
+    <article class="collection-row" id="everyday" aria-labelledby="everyday-title">
+      <div class="collection-photo">
+        <img src="images/coll-everyday.jpg" alt="Silver necklace and bracelet styled together on a clean white background" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 03 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Quiet Luxury, Daily</span>
+        <h2 id="everyday-title">Everyday Jewellery</h2>
+        <p>Luxury does not need an occasion. The Everyday Jewellery collection gathers lightweight chains, petite pendants, polished hoops and comfortable studs designed to move with you from morning meetings to evening plans.</p>
+        <p>Mix cool silver chains with warm gold accents for a modern layered look, or keep it minimal with a single signature pendant and matching studs. Chosen for low-profile settings and easy clasps, these are the pieces that become part of your daily ritual.</p>
+        <div class="collection-tags"><span>Featherlight Chains</span><span>Everyday Studs</span><span>Stacking Bracelets</span><span>Layering Pendants</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="silver.html">Explore Silver Everyday</a>
+          <a class="btn btn-outline" href="gold.html#subcat-chains">Shop Gold Chains</a>
+        </div>
+      </div>
+    </article>
+    <article class="collection-row is-reversed" id="traditional" aria-labelledby="traditional-title">
+      <div class="collection-photo">
+        <img src="images/coll-traditional.jpg" alt="Gold earrings styled on a model in a traditional jewellery look" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 04 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Living Heritage</span>
+        <h2 id="traditional-title">Traditional Indian Jewellery</h2>
+        <p>Temple reliefs, classical lotus and paisley motifs, bell-shaped jhumkas and antique gold patinas — Indian jewellery traditions carry centuries of regional artistry. This collection honours that visual vocabulary with pieces rooted in timeless craft.</p>
+        <p>Wear a heritage jhumka with a handloom cotton saree for understated grace, or layer traditional gold necklaces with festive silk and zari weaves. Each silhouette celebrates the detailing, symbolism and cultural memory that make Indian adornment distinctive.</p>
+        <div class="collection-tags"><span>Temple Jewellery</span><span>Jhumkas</span><span>Antique Gold</span><span>Paisley &amp; Lotus Motifs</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="gold.html#subcat-earrings">Shop Gold Jhumkas &amp; Earrings</a>
+          <a class="btn btn-outline" href="about.html#craftsmanship">About Craftsmanship</a>
+        </div>
+      </div>
+    </article>
+    <article class="collection-row" id="festive" aria-labelledby="festive-title">
+      <div class="collection-photo">
+        <img src="images/coll-festive.jpg" alt="Drop earrings photographed against a rich green festive backdrop" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 05 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Celebration Ready</span>
+        <h2 id="festive-title">Festive Jewellery</h2>
+        <p>Festivals are an invitation to dress in light. Our Festive Jewellery collection balances celebratory shimmer with wearability — luminous drop earrings, radiant pendants, glowing bangles and necklaces that glow against rich festive fabrics.</p>
+        <p>Whether you are hosting family for Diwali puja, dressing for Eid gatherings, celebrating Pongal or attending a sangeet, choose one hero piece to lead and let supporting accents echo its colour and finish without competing for attention.</p>
+        <div class="collection-tags"><span>Festive Drops</span><span>Stone Accents</span><span>Statement Pendants</span><span>Celebratory Gold</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="gold.html">Explore Gold Festive Picks</a>
+          <a class="btn btn-outline" href="diamond.html">Explore Diamond Picks</a>
+        </div>
+      </div>
+    </article>
+    <article class="collection-row is-reversed" id="modern-diamond" aria-labelledby="modern-diamond-title">
+      <div class="collection-photo">
+        <img src="images/coll-modern-diamond.jpg" alt="Fine white-metal necklace with sparkling stone detail on a white background" loading="lazy" decoding="async" width="1200" height="930">
+        <span class="collection-photo-tag">Edit 06 / 06 · Curated photo showcase (demo)</span>
+      </div>
+      <div class="collection-copy">
+        <span class="eyebrow">Contemporary Brilliance</span>
+        <h2 id="modern-diamond-title">Modern Diamond Collection</h2>
+        <p>Clean geometry, fluid line settings and solitaire-inspired centres — the Modern Diamond Collection reimagines diamond jewellery for contemporary life. Designed to feel as natural with a tailored blazer as with an evening gown.</p>
+        <p>Discover line necklaces that trace the collarbone, airy diamond-look pendants, sleek bangles and rings built around light. Understated by design yet unmistakable in sparkle, these pieces make modern heirlooms of everyday milestones.</p>
+        <div class="collection-tags"><span>Line Necklaces</span><span>Solitaire Inspiration</span><span>Diamond Studs</span><span>Tennis Silhouettes</span></div>
+        <div class="btn-row">
+          <a class="btn btn-dark" href="diamond.html">Shop Diamond Jewellery</a>
+          <a class="btn btn-outline" href="diamond.html#guide-heading">Diamond 4Cs Guide</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="cta-band" aria-label="Call to action">
+  <div class="container cta-inner">
+    <div>
+      <h2>Not Sure Where to Begin?</h2>
+      <p>Browse all 36 demo pieces in one filterable view, or filter directly by gold, silver or diamond on our metal boutique pages.</p>
+    </div>
+    <div class="btn-row">
+      <a class="btn btn-gold" href="shop.html">Shop All Jewellery</a>
+      <a class="btn btn-outline-light" href="contact.html">Speak to Us (Demo)</a>
+    </div>
+  </div>
+</section>
+<div id="demo-bag" class="demo-popover" popover="auto">
+  <div class="popover-head">
+    <h3>Demo Bag Preview</h3>
+    <button type="button" class="popover-close" popovertarget="demo-bag" popovertargetaction="hide" aria-label="Close demo bag message">✕</button>
+  </div>
+  <p class="popover-text"><strong>Added to demo preview only.</strong> No item was saved to a real cart, no order was placed and no payment was taken. Cart, checkout and payments are illustrations on this demo website.</p>
+  <div class="btn-row">
+    <a class="btn btn-dark btn-sm" href="shop.html">Continue Browsing</a>
+    <button type="button" class="btn btn-outline btn-sm" popovertarget="demo-bag" popovertargetaction="hide">Got It</button>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <!-- Footer logo (text-based, easy to replace) -->
+        <a class="brand" href="index.html" aria-label="Shree Ganesh Jewellers — Home">
+          <span class="brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M16 3l5 7-5 19-5-19 5-7z"/><path d="M16 3v26M6 10h20M6 10l10 19 10-19" opacity="0.75"/><circle cx="16" cy="16" r="12.5" stroke-width="0.8" stroke-dasharray="2 3"/></svg></span>
+          <span class="brand-text">
+            <span class="brand-name">Shree Ganesh</span>
+            <span class="brand-sub">Jewellers</span>
+          </span>
+        </a>
+        <p class="footer-tagline">“Tradition in Every Detail, Elegance in Every Creation.”</p>
+        <p class="footer-blurb">A luxury demonstration showcase celebrating gold, silver and diamond jewellery inspired by Indian craftsmanship.</p>
+        <div class="footer-contact">
+          <p class="footer-contact-person">Contact Person: <strong>Tarun Singh</strong></p>
+          <a class="footer-contact-phone" href="tel:8171803645" aria-label="Call Tarun Singh on 8171803645">Phone: 8171803645</a>
+        </div>
+        
+      <div class="social-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><path d="M14.5 8.5H17V4.8h-2.8c-2.6 0-4.2 1.6-4.2 4.3v2H7.5V15H10v6h3.8v-6h2.8l.5-3.9h-3.3V9.3c0-.6.3-.8.7-.8z" fill="currentColor" stroke="none"/></svg></a>
+        <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M10 19l2.2-8.5M9.5 10.5c-.4-2 1-3.7 2.8-3.7 1.9 0 3.1 1.3 3.1 3.2 0 2.1-1 3.7-2.5 3.7-.8 0-1.4-.5-1.3-1.3"/></svg></a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube (external demo link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.5l5 2.5-5 2.5v-5z" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+      </div>
+      <div class="footer-col">
+        <h3>Shop Jewellery</h3>
+        <ul>
+          <li><a href="shop.html">All Jewellery</a></li>
+          <li><a href="gold.html">Gold Jewellery</a></li>
+          <li><a href="silver.html">Silver Jewellery</a></li>
+          <li><a href="diamond.html">Diamond Jewellery</a></li>
+          <li><a href="product.html">Featured Piece Details</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Collections</h3>
+        <ul>
+          <li><a href="collections.html#wedding">Wedding Jewellery</a></li>
+          <li><a href="collections.html#bridal-gold">Bridal Gold</a></li>
+          <li><a href="collections.html#everyday">Everyday Jewellery</a></li>
+          <li><a href="collections.html#traditional">Traditional Indian</a></li>
+          <li><a href="collections.html#festive">Festive Jewellery</a></li>
+          <li><a href="collections.html#modern-diamond">Modern Diamond</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Maison &amp; Care</h3>
+        <ul>
+          <li><a href="about.html">Our Story &amp; Values</a></li>
+          <li><a href="about.html#craftsmanship">Indian Craftsmanship</a></li>
+          <li><a href="contact.html">Contact &amp; Store Details</a></li>
+          <li><a href="product.html#delivery">Delivery Information</a></li>
+          <li><a href="product.html#care">Jewellery Care Guide</a></li>
+          <li><a href="contact.html#faq">Demo FAQs</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="demo-note footer-demo-notice" id="demo-notice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" ><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></svg>
+      <div>
+        <strong>Demonstration website — please read.</strong>
+        This is a frontend-only concept for <strong>Shree Ganesh Jewellers</strong>. All product names, prices in INR, purity, weights, stone details, ratings and availability are fictional sample data and do <strong>not</strong> represent actual shop inventory or offers. Cart, checkout, login, payments, search, newsletter and contact forms are non-transactional demos; no submissions are processed or stored. Direct contact person: Tarun Singh (phone/WhatsApp: 8171803645). Shop address, email and opening hours on the Contact page remain editable placeholders.
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="footer-bottom-bar">
+        <span>© 2026 Shree Ganesh Jewellers — Demonstration Website. All rights reserved.</span>
+        <span>Built with HTML5 &amp; CSS3 only · No online transactions</span>
+      </div>
+      <p class="footer-credits">Demo imagery note: Sample photography is bundled locally for educational and design-preview purposes only and belongs to its respective photographers/rights holders (source credits and replacement instructions are documented in README.md). Replace all sample imagery and demo values with the boutique's own licensed assets and verified data before any commercial use.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
